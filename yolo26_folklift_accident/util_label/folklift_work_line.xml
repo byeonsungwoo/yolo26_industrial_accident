@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<annotations>
+  <version>1.1</version>
+  <meta>
+    <job>
+      <id>40</id>
+      <size>6</size>
+      <mode>annotation</mode>
+      <overlap>0</overlap>
+      <bugtracker></bugtracker>
+      <created>2026-01-30 04:53:26.143549+00:00</created>
+      <updated>2026-01-30 05:37:28.554313+00:00</updated>
+      <subset>default</subset>
+      <start_frame>0</start_frame>
+      <stop_frame>5</stop_frame>
+      <frame_filter></frame_filter>
+      <segments>
+        <segment>
+          <id>40</id>
+          <start>0</start>
+          <stop>5</stop>
+          <url>http://192.168.0.71:16304/api/jobs/40</url>
+        </segment>
+      </segments>
+      <owner>
+        <username>safeai</username>
+        <email>admin@safeai.kr</email>
+      </owner>
+      <assignee></assignee>
+      <labels>
+        <label>
+          <name>line_point</name>
+          <color>#be367a</color>
+          <type>points</type>
+          <attributes>
+          </attributes>
+        </label>
+      </labels>
+    </job>
+    <dumped>2026-01-30 05:37:49.515133+00:00</dumped>
+  </meta>
+  <image id="0" name="view1_0011.jpg" width="1920" height="1080">
+    <points label="line_point" source="manual" occluded="0" points="1115.11,557.57" z_order="0">
+    </points>
+    <points label="line_point" source="manual" occluded="0" points="699.70,560.30" z_order="0">
+    </points>
+    <points label="line_point" source="manual" occluded="0" points="8.34,1050.49" z_order="0">
+    </points>
+    <points label="line_point" source="manual" occluded="0" points="1828.64,988.64" z_order="0">
+    </points>
+  </image>
+  <image id="1" name="view2_0002.jpg" width="1920" height="1080">
+    <points label="line_point" source="manual" occluded="0" points="823.25,430.79;1214.70,421.90" z_order="0">
+    </points>
+    <points label="line_point" source="manual" occluded="0" points="1917.02,848.82;749.48,1064.23" z_order="0">
+    </points>
+  </image>
+  <image id="2" name="view3_0056.jpg" width="1920" height="1080">
+    <points label="line_point" source="manual" occluded="0" points="1580.62,577.34;1076.03,590.13;6.85,857.67;1919.97,905.87" z_order="0">
+    </points>
+  </image>
+  <image id="3" name="view4_0100.jpg" width="1920" height="1080">
+    <points label="line_point" source="manual" occluded="0" points="215.38,343.25;782.92,223.25;1693.74,438.66;1061.28,1052.43" z_order="0">
+    </points>
+  </image>
+  <image id="4" name="view5_0109.jpg" width="1920" height="1080">
+    <points label="line_point" source="manual" occluded="0" points="1767.51,599.97;1918.98,677.67;0.95,899.97;309.80,1075.05" z_order="0">
+    </points>
+  </image>
+  <image id="5" name="view6_0056.jpg" width="1920" height="1080">
+    <points label="line_point" source="manual" occluded="0" points="0.95,864.56;0.95,1033.74;1919.97,642.26;1918.98,705.21" z_order="0">
+    </points>
+  </image>
+</annotations>
